@@ -52,8 +52,8 @@ curl_close($ch);
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
 <title>SPIRAL CTF 2026</title>
 </head>
 <body>
@@ -62,6 +62,6 @@ curl_close($ch);
 <?php
 echo("<p>It is the FLAG of SPIRAL CTF 2026.</p>");
 ?>
-</body>
 </div>
+</body>
 </html>
