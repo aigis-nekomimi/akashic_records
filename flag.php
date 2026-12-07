@@ -59,8 +59,8 @@ curl_close($ch);
 <body>
 <div align="center">
 <h1>では、約束。帰ってくること。もう1度会いましょう。絶対です。</h1>
-<?php
-echo("<p>It is the FLAG of SPIRAL CTF 2026.</p>");
+<?php /* spctf2026{akashic_rec0rds_Is_tHE_top_5ecRet_at_thi5_Pr0jeCT} */ ?>
+<?= "<p>It is the FLAG of SPIRAL CTF 2026.</p>"; ?>
 ?>
 </div>
 </body>
